@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DJ Anilton Estruturas e Iluminação. Palcos, estruturas, iluminação profissional e sonorização para eventos. Solicite seu orçamento.">
+  <meta name="theme-color" content="#080808">
+  <title>DJ Anilton | Estruturas e Iluminação</title>
+  <style>
+    :root{--gold:#f5bd19;--gold2:#ffdf62;--black:#080808;--panel:#141414;--white:#f8f8f8;--muted:#bdbdbd}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;background:var(--black);color:var(--white);line-height:1.55}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(5,5,5,.94);border-bottom:1px solid #4b3907;backdrop-filter:blur(10px)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.7px}
+    .brand-mark{width:44px;height:44px;border:2px solid var(--gold);color:var(--gold);display:grid;place-items:center;transform:rotate(45deg);font-size:25px}
+    .brand-mark span{transform:rotate(-45deg)}
+    .brand small{display:block;font-size:10px;letter-spacing:2px;color:#ddd}
+    nav{display:flex;gap:24px;font-size:14px;color:#eee}
+    nav a:hover{color:var(--gold)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:999px;background:var(--gold);color:#111;font-weight:900;border:0;transition:.2s}
+    .btn:hover{background:var(--gold2);transform:translateY(-2px)}
+    .hero{position:relative;overflow:hidden;padding:90px 0 82px;background:radial-gradient(ellipse at 78% 45%,#30205c 0,transparent 36%),radial-gradient(ellipse at 88% 15%,#123d69 0,transparent 30%),linear-gradient(115deg,#080808 0%,#101018 58%,#090909 100%)}
+    .hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 90px,rgba(245,189,25,.07) 91px 93px,transparent 94px 180px);pointer-events:none}
+    .hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:35px;align-items:center}
+    .eyebrow{color:var(--gold);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:12px}
+    h1{font-size:clamp(42px,7vw,76px);line-height:.98;margin:15px 0;color:#fff;letter-spacing:-2px}
+    h1 em{font-style:normal;color:var(--gold)}
+    .sub{font-size:clamp(17px,2vw,21px);color:#ddd;max-width:590px;margin:20px 0 27px}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+    .btn-outline{border:1px solid var(--gold);color:var(--gold);padding:12px 19px;border-radius:999px;font-weight:800}
+    .stage{min-height:310px;border:1px solid #72570e;border-radius:20px;position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(5,5,5,.1),rgba(0,0,0,.88)),radial-gradient(ellipse at 50% 25%,#6b37b9 0,#173d83 26%,#101018 62%,#050505 100%);box-shadow:0 0 45px #34225a55}
+    .stage:before{content:"";position:absolute;left:8%;right:8%;top:15%;height:8px;border:2px solid #bbb;border-bottom:0;transform:perspective(200px) rotateX(-12deg);box-shadow:0 0 10px #fff}
+    .beam{position:absolute;top:12%;width:3px;height:75%;background:linear-gradient(#fff,transparent);filter:blur(2px);transform-origin:top;opacity:.8}
+    .b1{left:24%;transform:rotate(25deg);background:linear-gradient(#ffdc55,transparent)}
+    .b2{left:48%;transform:rotate(-12deg)}
+    .b3{left:73%;transform:rotate(-28deg);background:linear-gradient(#c08bff,transparent)}
+    .stage-label{position:absolute;bottom:22px;left:20px;right:20px;text-align:center;font-weight:900;letter-spacing:3px;color:#fff;text-shadow:0 2px 10px #000}
+    .stage-label strong{display:block;color:var(--gold);font-size:27px}
+    section{padding:72px 0}
+    .section-title{text-align:center;margin-bottom:34px}
+    .section-title h2{font-size:clamp(27px,4vw,39px);text-transform:uppercase}
+    .section-title h2 span{color:var(--gold)}
+    .section-title p{color:var(--muted);margin-top:8px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:linear-gradient(145deg,#1b1b1b,#0e0e0e);border:1px solid #5d470d;border-radius:15px;padding:25px;min-height:190px}
+    .icon{font-size:31px;color:var(--gold);margin-bottom:12px}
+    .card h3{font-size:19px;margin-bottom:8px}
+    .card p{color:var(--muted);font-size:14px}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .gallery-item{min-height:190px;border-radius:14px;border:1px solid #80600e;display:flex;align-items:end;padding:18px;font-weight:900;background:linear-gradient(140deg,#251b44,#101a35 50%,#090909);position:relative;overflow:hidden}
+    .gallery-item:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(110deg,transparent 0 35px,#ffffff18 36px 38px,transparent 39px 75px)}
+    .gallery-item span{position:relative;text-shadow:0 2px 8px #000}
+    .cta{background:linear-gradient(110deg,#17130a,#24200f);border-block:1px solid #70550e;text-align:center}
+    .cta h2{font-size:clamp(27px,4vw,40px);margin-bottom:10px}
+    .cta p{color:#ddd;margin-bottom:23px}
+    footer{padding:30px 0;color:#aaa;font-size:13px;text-align:center}
+    footer strong{color:var(--gold)}
+    .wa-float{position:fixed;right:20px;bottom:20px;z-index:20;border-radius:50px;padding:14px 18px;background:#20c766;color:#061b0d;font-weight:900;box-shadow:0 5px 25px #0008}
+    @media(max-width:760px){.nav{padding:13px 0;flex-wrap:wrap}.nav nav{order:3;width:100%;justify-content:space-between;gap:8px;font-size:12px}.nav>.btn{font-size:12px;padding:10px 13px}.hero{padding:65px 0}.hero-grid{grid-template-columns:1fr}.stage{min-height:230px}.cards{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}.gallery-item{min-height:145px}}
+    @media(max-width:420px){.brand{font-size:14px}.gallery{grid-template-columns:1fr}.gallery-item{min-height:130px}}
+  </style>
+  <style>
+    .intro-screen{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#050505;animation:introAway 1s ease 2.4s forwards;pointer-events:none}
+    .intro-screen:before,.intro-screen:after{content:"";position:absolute;width:130vw;height:2px;background:linear-gradient(90deg,transparent,#f5bd19,transparent);filter:drop-shadow(0 0 12px #f5bd19);animation:lightSweep 1.4s ease-in-out infinite alternate}
+    .intro-screen:after{transform:rotate(25deg);animation-delay:.25s}
+    .intro-logo{position:relative;color:#fff;text-align:center;font-weight:900;letter-spacing:3px;font-size:clamp(34px,8vw,70px);text-shadow:0 0 18px #f5bd19;animation:logoReveal 1.1s ease both}
+    .intro-logo span{color:#f5bd19}.intro-logo small{display:block;font-size:clamp(10px,2vw,15px);letter-spacing:5px;margin-top:10px;color:#eee}
+    @keyframes lightSweep{from{transform:translateX(-12%) rotate(-18deg);opacity:.35}to{transform:translateX(12%) rotate(-18deg);opacity:1}}
+    @keyframes logoReveal{from{opacity:0;transform:scale(.82);filter:blur(8px)}to{opacity:1;transform:scale(1);filter:blur(0)}}
+    @keyframes introAway{to{opacity:0;visibility:hidden}}
+  </style>
+</head>
+<body>
+<div class="intro-screen" aria-label="Abertura DJ Anilton"><div class="intro-logo">DJ <span>ANILTON</span><small>ESTRUTURAS E ILUMINAÇÃO</small></div></div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio"><span class="brand-mark"><span>A</span></span><span>DJ ANILTON<small>ESTRUTURAS E ILUMINAÇÃO</small></span></a>
+    <nav><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#contato">Contato</a><a href="https://instagram.com/dj.anilton" target="_blank" rel="noopener">Instagram</a></nav>
+    <a class="btn" href="https://wa.me/5574999618658?text=Ol%C3%A1%2C%20quero%20solicitar%20um%20or%C3%A7amento%20para%20meu%20evento." target="_blank" rel="noopener">☏ Solicitar orçamento</a>
+  </div>
+</header>
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Seu evento merece destaque</div>
+        <h1>DJ <em>ANILTON</em><br>ESTRUTURAS<br>& ILUMINAÇÃO</h1>
+        <p class="sub">Transformamos sua festa em um grande espetáculo com estruturas, palcos e iluminação para momentos inesquecíveis.</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://wa.me/5574999618658?text=Ol%C3%A1%2C%20quero%20solicitar%20um%20or%C3%A7amento%20para%20meu%20evento." target="_blank" rel="noopener">☏ Pedir orçamento pelo WhatsApp</a>
+          <a class="btn-outline" href="#servicos">Conhecer serviços</a>
+        </div>
+      </div>
+      <div class="stage" aria-label="Ilustração de palco com iluminação de evento">
+        <i class="beam b1"></i><i class="beam b2"></i><i class="beam b3"></i>
+        <div class="stage-label"><strong>DJ ANILTON</strong>ESTRUTURA • LUZ • IMPACTO</div>
+      </div>
+    </div>
+  </section>
+  <section id="servicos">
+    <div class="wrap">
+      <div class="section-title"><h2>Nossos <span>serviços</span></h2><p>Estrutura e produção para valorizar cada momento da sua festa.</p></div>
+      <div class="cards">
+        <article class="card"><div class="icon">▥</div><h3>Palcos e estruturas</h3><p>Montagem de estruturas para festas, shows, eventos e celebrações.</p></article>
+        <article class="card"><div class="icon">✦</div><h3>Iluminação profissional</h3><p>Iluminação cênica para criar o clima certo e destacar seu evento.</p></article>
+        <article class="card"><div class="icon">♫</div><h3>Sonorização</h3><p>Som para dar energia à programação e tornar a experiência completa.</p></article>
+      </div>
+    </div>
+  </section>
+  <section id="galeria">
+    <div class="wrap">
+      <div class="section-title"><h2>Galeria de <span>eventos</span></h2><p>Alguns espaços para você imaginar seu próximo evento. Substitua por fotos reais dos seus trabalhos.</p></div>
+      <div class="gallery">
+        <div class="gallery-item"><span>Palcos e estruturas</span></div>
+        <div class="gallery-item"><span>Iluminação de festas</span></div>
+        <div class="gallery-item"><span>Sonorização</span></div>
+      </div>
+    </div>
+  </section>
+  <section class="cta" id="contato">
+    <div class="wrap">
+      <h2>Vamos fazer seu evento acontecer?</h2>
+      <p>Entre em contato, conte um pouco sobre sua festa e solicite seu orçamento.</p>
+      <a class="btn" href="https://wa.me/5574999618658?text=Ol%C3%A1%2C%20sou%20cliente%20e%20quero%20um%20or%C3%A7amento%20com%20a%20DJ%20Anilton." target="_blank" rel="noopener">Conversar com a DJ Anilton</a>
+      <p style="margin:18px 0 0;color:#f5bd19;font-weight:800">WhatsApp: (74) 99961-8658</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><strong>DJ ANILTON — ESTRUTURAS E ILUMINAÇÃO</strong><br>Palcos • Estruturas • Iluminação • Sonorização<br>© 2026 DJ Anilton. Todos os direitos reservados.</div></footer>
+<div style="text-align:center;padding:0 0 22px;color:#f5bd19"><a href="https://instagram.com/dj.anilton" target="_blank" rel="noopener">Instagram: @dj.anilton</a></div>
+<a class="wa-float" href="https://wa.me/5574999618658?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Fale pelo WhatsApp">WhatsApp ↗</a>
+</body>
+</html>

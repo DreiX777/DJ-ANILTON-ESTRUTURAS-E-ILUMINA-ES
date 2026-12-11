@@ -1,0 +1,9 @@
+DJ ANILTON — pacote do site
+
+Abra index.html para visualizar localmente.
+Contato atualizado: (74) 99961-8658
+Instagram: @dj.anilton
+
+O pacote contém uma abertura animada em CSS com o nome da empresa e uma imagem promocional de referência. A imagem incluída é uma arte de referência, não um arquivo de logo isolado.
+
+Para publicar na Vercel, envie o conteúdo desta pasta como um novo deployment do projeto existente, sem excluir o deployment atual.
